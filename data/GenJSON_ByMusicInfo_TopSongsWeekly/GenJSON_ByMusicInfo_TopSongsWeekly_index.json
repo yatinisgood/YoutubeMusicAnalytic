@@ -2242,5 +2242,25 @@
   {
     "label": "20261119",
     "file": "GenJSON_ByMusicInfo_TopSongsWeekly_20261119.json"
+  },
+  {
+    "label": "20261126",
+    "file": "GenJSON_ByMusicInfo_TopSongsWeekly_20261126.json"
+  },
+  {
+    "label": "20261203",
+    "file": "GenJSON_ByMusicInfo_TopSongsWeekly_20261203.json"
+  },
+  {
+    "label": "20261210",
+    "file": "GenJSON_ByMusicInfo_TopSongsWeekly_20261210.json"
+  },
+  {
+    "label": "20261217",
+    "file": "GenJSON_ByMusicInfo_TopSongsWeekly_20261217.json"
+  },
+  {
+    "label": "20261224",
+    "file": "GenJSON_ByMusicInfo_TopSongsWeekly_20261224.json"
   }
 ]
