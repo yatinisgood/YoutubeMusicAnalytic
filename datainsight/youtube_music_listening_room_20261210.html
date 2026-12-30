@@ -33,6 +33,15 @@
     @media(max-width:480px){.listening-room{padding:12px 6px}.tracks{gap:6px}.track{padding:8px;grid-template-columns:12px 28px minmax(0,1fr);gap:4px;border-radius:10px}.cover{width:28px;height:28px;border-radius:5px}.track-title{font-size:13px}.track-no,.track-tag,.track-artist{font-size:9px}.track-note{font-size:10px;line-height:1.65;margin-top:8px}.track-action{font-size:10px;letter-spacing:0}.track-action span{font-size:12px}.room-footnote{font-size:10px}.track-info{overflow-wrap:anywhere}}
     @media(prefers-reduced-motion:reduce){.track{transition:none}.track:hover{transform:none}}
   .track-info{overflow-wrap:anywhere}
+  
+    /* 上排：序號、封面、歌曲資訊；下排：整張卡片寬度的推薦文字與收聽連結 */
+    .track{grid-template-rows:auto auto auto auto 1fr;row-gap:0}
+    .track-info{display:contents}
+    .track-no,.cover{grid-row:1 / 4}
+    .track-no{grid-column:1}.cover{grid-column:2}
+    .track-tag,.track-title,.track-artist{grid-column:3;min-width:0}
+    .track-note{grid-column:1 / -1;margin:14px 0 2px}
+    .track-action{grid-column:1 / -1;padding-top:10px}
   </style>
 </head>
 <body>
